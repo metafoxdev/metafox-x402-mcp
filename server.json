@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "dev.metafox/x402-crypto-intel",
+  "description": "Solana & EVM rug/honeypot audits, Polymarket arbitrage, funding rates & wallet profiler (x402)",
+  "repository": {
+    "url": "https://github.com/metafoxdev/metafox-x402-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://metafox.dev/x402/mcp"
+    }
+  ]
+}
